@@ -1,0 +1,33 @@
+/* ─── MP Design System ─────────────────────────────────────────────────────── */
+:root {
+  /* Surfaces — warm charcoal, not blue-black */
+  --bg:           #111110;
+  --bg-subtle:    #161614;
+  --surface:      #1c1c1a;
+  --surface-raised: #232320;
+  --overlay:      #2a2a27;
+
+  /* Borders */
+  --border:       rgba(255,255,255,0.07);
+  --border-strong: rgba(255,255,255,0.13);
+
+  /* Ink blue — single accent, no rainbow */
+  --ink:          #3b82f6;
+  --ink-dim:      rgba(59,130,246,0.15);
+  --ink-hover:    #60a5fa;
+
+  /* Semantic */
+  --green:        #34d399;
+  --amber:        #fbbf24;
+  --red:          #f87171;
+
+  /* Text */
+  --text-hi:      #f0eeea;
+  --text-md:      #9b9893;
+  --text-lo:      #5a5855;
+
+  /* Misc */
+  --radius:       6px;
+  --radius-lg:    10px;
+  --radius-xl:    14px;
+}
